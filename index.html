@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Code Learning Hub</title>
+
+    <link rel="icon" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= LOADING SCREEN ================= -->
+
+<div id="loader">
+
+    <img src="logo.png" alt="Code Learning Logo">
+
+    <h1>CODE <span>LEARNING</span></h1>
+
+    <p>Learn • Practice • Build</p>
+
+    <div class="loader-line">
+        <div></div>
+    </div>
+
+</div>
+
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <button id="menuButton" class="menu-button">
+        ☰
+    </button>
+
+    <a href="#home" class="logo-area">
+
+        <img src="logo.png" alt="Logo">
+
+        <div>
+            <strong>
+                CODE <span>LEARNING</span>
+            </strong>
+
+            <small>
+                Learn • Practice • Build
+            </small>
+        </div>
+
+    </a>
+
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search lessons...">
+
+        <button id="searchButton">
+            🔍
+        </button>
+
+    </div>
+
+
+    <div class="header-stats">
+
+        <span>
+            ⭐ <b id="topXP">0</b> XP
+        </span>
+
+        <span>
+            🏆 <b id="topBadges">0</b>
+        </span>
+
+        <button id="themeButton">
+            🌙
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside id="sidebar" class="sidebar">
+
+    <nav>
+
+        <a href="#home">
+            🏠 Home
+        </a>
+
+        <a href="#languages">
+            💻 Languages
+        </a>
+
+        <a href="#topics">
+            📚 Topics
+        </a>
+
+        <a href="#practice">
+            🧩 Practice
+        </a>
+
+        <a href="#progress">
+            📊 Progress
+        </a>
+
+        <a href="#how">
+            ❓ How to Use
+        </a>
+
+        <a href="#about">
+            ℹ️ About
+        </a>
+
+    </nav>
+
+
+    <div class="sidebar-bottom">
+
+        <img src="logo.png" alt="Logo">
+
+        <strong>
+            KEEP CODING
+        </strong>
+
+        <span>
+            KEEP GROWING
+        </span>
+
+    </div>
+
+</aside>
+
+
+<!-- ================= MAIN ================= -->
+
+<main id="main">
+
+
+<!-- ================= HOME ================= -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="welcome">
+            WELCOME TO
+        </p>
+
+        <h1>
+            Code <span>Learning Hub</span>
+        </h1>
+
+        <p class="hero-description">
+
+            Learn coding step by step.
+            Write real code, solve exercises,
+            earn XP and become a better programmer.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a href="#languages" class="button primary">
+                🚀 Start Learning
+            </a>
+
+            <a href="#practice" class="button secondary">
+                🧩 Practice Now
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-image">
+
+        <img
+            src="logo.png"
+            alt="Code Learning">
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= LANGUAGES ================= -->
+
+<section id="languages" class="section">
+
+    <h2>
+        💻 Choose Your Language
+    </h2>
+
+    <p class="section-subtitle">
+        Choose a programming language and start practicing.
+    </p>
+
+
+    <div class="language-grid">
+
+
+        <!-- PYTHON -->
+
+        <article class="language-card python-card">
+
+            <div class="language-icon">
+                🐍
+            </div>
+
+            <h3>
+                Python
+            </h3>
+
+            <p>
+                Learn Python from the basics
+                to advanced programming.
+            </p>
+
+            <button
+                class="select-language"
+                data-language="Python">
+
+                Start Python →
+
+            </button>
+
+        </article>
+
+
+
+        <!-- HTML -->
+
+        <article class="language-card html-card">
+
+            <div class="language-icon">
+                HTML
+            </div>
+
+            <h3>
+                HTML
+            </h3>
+
+            <p>
+                Learn how to create
+                webpages and websites.
+            </p>
+
+            <button
+                class="select-language"
+                data-language="HTML">
+
+                Start HTML →
+
+            </button>
+
+        </article>
+
+
+
+        <!-- CSS -->
+
+        <article class="language-card css-card">
+
+            <div class="language-icon">
+                CSS
+            </div>
+
+            <h3>
+                CSS
+            </h3>
+
+            <p>
+                Learn how to design
+                beautiful websites.
+            </p>
+
+            <button
+                class="select-language"
+                data-language="CSS">
+
+                Start CSS →
+
+            </button>
+
+        </article>
+
+
+
+        <!-- JAVASCRIPT -->
+
+        <article class="language-card javascript-card">
+
+            <div class="language-icon">
+                JS
+            </div>
+
+            <h3>
+                JavaScript
+            </h3>
+
+            <p>
+                Make websites interactive
+                and dynamic.
+            </p>
+
+            <button
+                class="select-language"
+                data-language="JavaScript">
+
+                Start JavaScript →
+
+            </button>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= LEVELS ================= -->
+
+<section id="topics" class="section levels-section">
+
+    <h2>
+        🎯 Learning Levels
+    </h2>
+
+    <div class="levels-grid">
+
+
+        <!-- BASIC -->
+
+        <article class="level-card basic">
+
+            <span>
+                LEVEL 1
+            </span>
+
+            <h3>
+                🟢 Basic
+            </h3>
+
+            <p>
+                Learn the foundations of programming.
+            </p>
+
+            <ul>
+
+                <li>
+                    Variables
+                </li>
+
+                <li>
+                    Data Types
+                </li>
+
+                <li>
+                    Lists
+                </li>
+
+                <li>
+                    Tuples
+                </li>
+
+                <li>
+                    Sets
+                </li>
+
+                <li>
+                    Dictionaries
+                </li>
+
+                <li>
+                    Conditions
+                </li>
+
+                <li>
+                    Loops
+                </li>
+
+            </ul>
+
+            <button
+                class="level-button"
+                data-level="Basic">
+
+                Start Basic
+
+            </button>
+
+        </article>
+
+
+
+        <!-- INTERMEDIATE -->
+
+        <article class="level-card intermediate">
+
+            <span>
+                LEVEL 2
+            </span>
+
+            <h3>
+                🟡 Intermediate
+            </h3>
+
+            <p>
+                Improve your programming skills.
+            </p>
+
+            <ul>
+
+                <li>
+                    Functions
+                </li>
+
+                <li>
+                    Modules
+                </li>
+
+                <li>
+                    Nested Loops
+                </li>
+
+                <li>
+                    Error Handling
+                </li>
+
+                <li>
+                    File Handling
+                </li>
+
+                <li>
+                    Advanced Collections
+                </li>
+
+                <li>
+                    DOM
+                </li>
+
+                <li>
+                    Events
+                </li>
+
+            </ul>
+
+            <button
+                class="level-button"
+                data-level="Intermediate">
+
+                Start Intermediate
+
+            </button>
+
+        </article>
+
+
+
+        <!-- ADVANCED -->
+
+        <article class="level-card advanced">
+
+            <span>
+                LEVEL 3
+            </span>
+
+            <h3>
+                🔴 Advanced
+            </h3>
+
+            <p>
+                Build bigger and more complex projects.
+            </p>
+
+            <ul>
+
+                <li>
+                    OOP
+                </li>
+
+                <li>
+                    APIs
+                </li>
+
+                <li>
+                    Web Applications
+                </li>
+
+                <li>
+                    Advanced JavaScript
+                </li>
+
+                <li>
+                    Data Projects
+                </li>
+
+                <li>
+                    Large Projects
+                </li>
+
+            </ul>
+
+            <button
+                class="level-button"
+                data-level="Advanced">
+
+                Start Advanced
+
+            </button>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= PRACTICE ================= -->
+
+<section id="practice" class="practice-section">
+
+    <div class="practice-header">
+
+        <div>
+
+            <p class="practice-label">
+                CODING PRACTICE
+            </p>
+
+            <h2>
+                ✍️ Write the Code
+            </h2>
+
+            <p>
+                Don't just read code.
+                Write it yourself!
+            </p>
+
+        </div>
+
+
+        <div class="exercise-number">
+
+            Exercise
+            <strong id="currentExercise">
+                1
+            </strong>
+            /
+            <strong id="totalExercises">
+                10
+            </strong>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- LANGUAGE SELECTOR -->
+
+    <div class="practice-controls">
+
+        <label>
+            Language
+        </label>
+
+        <select id="practiceLanguage">
+
+            <option value="Python">
+                Python
+            </option>
+
+            <option value="HTML">
+                HTML
+            </option>
+
+            <option value="CSS">
+                CSS
+            </option>
+
+            <option value="JavaScript">
+                JavaScript
+            </option>
+
+        </select>
+
+
+        <label>
+            Level
+        </label>
+
+        <select id="practiceLevel">
+
+            <option value="Basic">
+                Basic
+            </option>
+
+            <option value="Intermediate">
+                Intermediate
+            </option>
+
+            <option value="Advanced">
+                Advanced
+            </option>
+
+        </select>
+
+    </div>
+
+
+
+    <!-- QUESTION -->
+
+    <div class="exercise-card">
+
+        <div class="question-area">
+
+            <span class="question-label">
+                QUESTION
+            </span>
+
+            <h3 id="questionTitle">
+                Create a variable
+            </h3>
+
+            <p id="questionText">
+                Create a variable called name
+                and store your name in it.
+            </p>
+
+        </div>
+
+
+        <!-- HINT -->
+
+        <button
+            id="hintButton"
+            class="hint-button">
+
+            💡 Show Hint
+
+        </button>
+
+
+        <div
+            id="hintBox"
+            class="hint-box hidden">
+
+            Hint will appear here.
+
+        </div>
+
+
+        <!-- CODE EDITOR -->
+
+        <div class="editor">
+
+            <div class="editor-header">
+
+                <span>
+                    💻 Your Code
+                </span>
+
+                <span>
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </span>
+
+            </div>
+
+
+            <textarea
+                id="codeEditor"
+                spellcheck="false"
+                placeholder="Write your code here..."></textarea>
+
+        </div>
+
+
+        <!-- OUTPUT -->
+
+        <div class="output">
+
+            <div class="output-header">
+                ▶ Output
+            </div>
+
+            <pre id="outputBox">
+Your output will appear here...
+            </pre>
+
+        </div>
+
+
+        <!-- ACTION BUTTONS -->
+
+        <div class="editor-buttons">
+
+            <button
+                id="runButton"
+                class="run-button">
+
+                ▶ Run Code
+
+            </button>
+
+
+            <button
+                id="checkButton"
+                class="check-button">
+
+                ✓ Check Answer
+
+            </button>
+
+
+            <button
+                id="clearButton"
+                class="clear-button">
+
+                🗑 Clear
+
+            </button>
+
+        </div>
+
+
+        <!-- FEEDBACK -->
+
+        <div
+            id="feedback"
+            class="feedback hidden">
+
+        </div>
+
+
+        <!-- NEXT -->
+
+        <button
+            id="nextButton"
+            class="next-button">
+
+            Next Exercise →
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FEATURES ================= -->
+
+<section class="section features">
+
+    <div class="feature-card">
+
+        <span>
+            ✍️
+        </span>
+
+        <h3>
+            Write Code
+        </h3>
+
+        <p>
+            Practice by writing the code yourself.
+        </p>
+
+    </div>
+
+
+    <div class="feature-card">
+
+        <span>
+            ▶️
+        </span>
+
+        <h3>
+            Run Code
+        </h3>
+
+        <p>
+            Test your code and see the result.
+        </p>
+
+    </div>
+
+
+    <div class="feature-card">
+
+        <span>
+            🧩
+        </span>
+
+        <h3>
+            10+ Exercises
+        </h3>
+
+        <p>
+            Every topic contains multiple exercises.
+        </p>
+
+    </div>
+
+
+    <div class="feature-card">
+
+        <span>
+            🏆
+        </span>
+
+        <h3>
+            Earn XP
+        </h3>
+
+        <p>
+            Complete exercises and earn rewards.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= PROGRESS ================= -->
+
+<section id="progress" class="section progress-section">
+
+    <h2>
+        📊 Your Progress
+    </h2>
+
+
+    <div class="progress-main">
+
+        <div class="progress-top">
+
+            <strong>
+                Overall Progress
+            </strong>
+
+            <span id="progressPercent">
+                0%
+            </span>
+
+        </div>
+
+
+        <div class="progress-bar">
+
+            <div id="progressFill"></div>
+
+        </div>
+
+
+        <div class="progress-numbers">
+
+            <div>
+
+                <strong id="completedExercises">
+                    0
+                </strong>
+
+                <span>
+                    Exercises Completed
+                </span>
+
+            </div>
+
+
+            <div>
+
+                <strong id="totalXP">
+                    0
+                </strong>
+
+                <span>
+                    XP Earned
+                </span>
+
+            </div>
+
+
+            <div>
+
+                <strong id="badgeCount">
+                    0
+                </strong>
+
+                <span>
+                    Badges
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div
+        id="languageProgress"
+        class="language-progress">
+    </div>
+
+</section>
+
+
+
+<!-- ================= HOW TO USE ================= -->
+
+<section id="how" class="section">
+
+    <h2>
+        ❓ How to Use
+    </h2>
+
+
+    <div class="steps">
+
+        <div class="step">
+
+            <b>
+                1
+            </b>
+
+            <h3>
+                Choose a language
+            </h3>
+
+            <p>
+                Select Python, HTML, CSS
+                or JavaScript.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <b>
+                2
+            </b>
+
+            <h3>
+                Read the question
+            </h3>
+
+            <p>
+                Understand what the exercise
+                is asking you to do.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <b>
+                3
+            </b>
+
+            <h3>
+                Write the code
+            </h3>
+
+            <p>
+                Type your answer into
+                the coding editor.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <b>
+                4
+            </b>
+
+            <h3>
+                Check your answer
+            </h3>
+
+            <p>
+                Get feedback and earn XP
+                when you are correct.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="section about-section">
+
+    <h2>
+        ℹ️ About Code Learning
+    </h2>
+
+    <p>
+
+        Code Learning Hub is a beginner-friendly
+        coding practice website designed to help
+        students learn by actually writing code.
+
+        Learn the basics, practice exercises,
+        solve challenges, earn XP and track
+        your progress.
+
+    </p>
+
+
+    <div class="about-tip">
+
+        💡 <strong>Remember:</strong>
+
+        Making mistakes is part of learning.
+        Keep practicing and keep improving!
+
+    </div>
+
+</section>
+
+</main>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-main">
+
+        <div class="footer-logo">
+
+            <img
+                src="logo.png"
+                alt="Code Learning Logo">
+
+            <div>
+
+                <h3>
+                    Code Learning Hub
+                </h3>
+
+                <p>
+                    Learn • Practice • Build
+                </p>
+
+                <p>
+                    Made by
+                    <strong>
+                        TahaFarrukh-teach
+                    </strong>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                Explore
+            </h4>
+
+            <a href="#languages">
+                Languages
+            </a>
+
+            <a href="#topics">
+                Learning Levels
+            </a>
+
+            <a href="#practice">
+                Practice
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                Help
+            </h4>
+
+            <a href="#how">
+                How to Use
+            </a>
+
+            <a href="#about">
+                About
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <button
+        id="backTop"
+        class="back-top">
+
+        ↑ Back to Top
+
+    </button>
+
+
+    <div class="copyright">
+
+        © 2026 Code Learning Hub
+        • Made by TahaFarrukh-teach
+
+    </div>
+
+</footer>
+
+
+
+<!-- ================= MODAL ================= -->
+
+<div
+    id="modal"
+    class="modal hidden">
+
+    <div class="modal-content">
+
+        <button
+            id="closeModal"
+            class="close-modal">
+
+            ×
+
+        </button>
+
+
+        <h2 id="modalTitle">
+            Learning
+        </h2>
+
+
+        <p id="modalText">
+        </p>
+
+
+        <pre id="modalCode">
+        </pre>
+
+
+        <button
+            id="modalStart"
+            class="button primary">
+
+            Start Learning +10 XP
+
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= TOAST ================= -->
+
+<div id="toast"></div>
+
+
+
+<!-- ================= SCRIPT ================= -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
